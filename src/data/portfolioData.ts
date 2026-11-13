@@ -488,7 +488,7 @@ export const portfolioData: PortfolioData = {
       id: 'exp-zvezda',
       role: 'Практика / диплом',
       company: 'ССК «Звезда», ИТ-отдел',
-      period: 'Январь 2026 — март 2026',
+      period: 'Январь 2026 — май 2026',
       type: 'Практика',
       location: 'Удалённо',
       summary:
@@ -581,7 +581,7 @@ export const portfolioData: PortfolioData = {
       },
       {
         title: 'ССК «Звезда», ИТ-отдел — практика / диплом',
-        period: 'Январь 2026 — март 2026',
+        period: 'Январь 2026 — май 2026',
         projects: [
           {
             title: 'RIGBI — поиск по архиву Excel (ставили в работу)',
