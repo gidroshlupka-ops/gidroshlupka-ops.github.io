@@ -4,7 +4,6 @@ import {
   Mail,
   Send,
   Github,
-  Twitter,
   Copy,
   Check,
   Sparkles,
@@ -90,7 +89,7 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="snap-section relative w-full min-h-[100svh] flex flex-col justify-between gap-6 py-16 sm:py-20 px-4 sm:px-8 lg:px-12 overflow-x-hidden bg-[#0c0e12] select-none"
+      className="snap-section relative w-full min-h-[100svh] flex flex-col justify-between gap-6 py-16 sm:py-20 px-4 sm:px-8 lg:px-12 overflow-x-hidden bg-[#0c0e12]"
     >
       {/* Background Subtle Organic Gradient (Eye-Safe, Muted) */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
@@ -107,7 +106,7 @@ export function Contact() {
           </h2>
         </div>
         <span className="text-[11px] font-mono-tech text-white/40 hidden sm:inline">
-          AVAILABLE FOR FREELANCE & PROJECTS
+          OPEN TO WORK & PROJECTS
         </span>
       </div>
 
@@ -171,26 +170,15 @@ export function Contact() {
               </button>
             </div>
 
-            <div className="grid grid-cols-2 gap-2.5">
-              <a
-                href={portfolioData.personal.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-3.5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-white/20 flex items-center justify-center gap-2 text-xs font-mono-tech text-white/80 hover:text-white transition-colors"
-              >
-                <Github className="w-4 h-4 shrink-0" />
-                <span>GITHUB</span>
-              </a>
-              <a
-                href={portfolioData.personal.twitterUrl || 'https://x.com'}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-3.5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-white/20 flex items-center justify-center gap-2 text-xs font-mono-tech text-white/80 hover:text-white transition-colors"
-              >
-                <Twitter className="w-4 h-4 shrink-0 text-sky-400" />
-                <span>TWITTER</span>
-              </a>
-            </div>
+            <a
+              href={portfolioData.personal.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full p-3.5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-white/20 flex items-center justify-center gap-2 text-xs font-mono-tech text-white/80 hover:text-white transition-colors"
+            >
+              <Github className="w-4 h-4 shrink-0" />
+              <span>GITHUB</span>
+            </a>
           </div>
         </div>
 

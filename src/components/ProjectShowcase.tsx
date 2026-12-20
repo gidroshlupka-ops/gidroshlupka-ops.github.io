@@ -14,7 +14,6 @@ import {
 } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import { ProjectItem } from '../types';
-import { TechIcon } from './TechIcon';
 import { ProjectModal } from './ProjectModal';
 
 const skipHeavyFx =
@@ -79,7 +78,7 @@ export function ProjectShowcase() {
   return (
     <section
       id="projects"
-      className="snap-section relative w-full min-h-[100svh] flex flex-col justify-between gap-6 py-16 sm:py-20 px-4 sm:px-8 lg:px-12 overflow-x-hidden bg-[#0c0e12] select-none"
+      className="snap-section relative w-full min-h-[100svh] flex flex-col justify-between gap-6 py-16 sm:py-20 px-4 sm:px-8 lg:px-12 overflow-x-hidden bg-[#0c0e12]"
     >
       {/* Background Project-Adaptive Glow (Muted, Matte, Eye-Safe) */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
@@ -116,7 +115,7 @@ export function ProjectShowcase() {
         </div>
 
         {/* Project Selector Pill Tabs (Exact Figma style from video) */}
-        <div className="flex items-center gap-1.5 p-1 bg-white/5 border border-white/10 rounded-full backdrop-blur-md overflow-x-auto max-w-full scrollbar-thin">
+        <div className="flex flex-wrap items-center justify-center gap-1.5 p-1 bg-white/5 border border-white/10 rounded-2xl backdrop-blur-md max-w-full">
           {projects.map((proj, idx) => {
             const isActive = activeIndex === idx;
             return (
@@ -255,9 +254,10 @@ export function ProjectShowcase() {
                       src={currentProject.previewImage}
                       alt={currentProject.title}
                       decoding="async"
-                      className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-60 lg:mix-blend-screen"
+                      fetchPriority="high"
+                      className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-90"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0c0e12] via-[#0c0e12]/60 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0c0e12] via-[#0c0e12]/25 to-transparent" />
                   </div>
 
                   {/* Top Status & Fullscreen Trigger */}
@@ -279,15 +279,7 @@ export function ProjectShowcase() {
                     </button>
                   </div>
 
-                  {/* Center Badge / Hover Prompt */}
-                  <div className="relative z-10 my-auto text-center space-y-2 py-4">
-                    <div className="inline-flex items-center justify-center p-3 rounded-2xl bg-black/70 border border-white/20 shadow-2xl backdrop-blur-md group-hover:border-white/50 transition-colors">
-                      <TechIcon name={currentProject.iconName} className="w-8 h-8 text-white" />
-                    </div>
-                    <div className="text-sm font-mono-tech font-bold text-white uppercase tracking-wider drop-shadow-md">
-                      {currentProject.tagline}
-                    </div>
-                  </div>
+                  <div className="relative z-10 my-auto" />
 
                   {/* Bottom Preview Action Pill */}
                   <div className="relative z-10 pt-3 border-t border-white/15 flex items-center justify-between">

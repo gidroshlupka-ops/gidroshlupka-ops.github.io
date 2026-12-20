@@ -8,12 +8,16 @@
     -moz-osx-font-smoothing: grayscale;
     background-color: #0c0e12;
     color: #f1f5f9;
+    user-select: text;
+    -webkit-user-select: text;
   }
 
   body {
     overflow-x: hidden;
     background-color: #0c0e12;
     color: #f1f5f9;
+    user-select: text;
+    -webkit-user-select: text;
   }
 
   /* Custom Clean Minimal Scrollbar */

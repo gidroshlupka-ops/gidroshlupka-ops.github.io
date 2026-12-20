@@ -33,7 +33,7 @@ export function Hero({ onOpenResume, onScrollToNext }: HeroProps) {
   return (
     <section
       id="hero"
-      className="snap-section relative w-full min-h-[100svh] flex flex-col justify-between gap-8 py-20 sm:py-24 px-4 sm:px-8 lg:px-12 overflow-x-hidden bg-[#0c0e12] select-none"
+      className="snap-section relative w-full min-h-[100svh] flex flex-col justify-between gap-8 py-20 sm:py-24 px-4 sm:px-8 lg:px-12 overflow-x-hidden bg-[#0c0e12]"
     >
       {/* Background Subtle Organic Gradient (Matte, Eye-Safe, Non-AI) */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
@@ -50,7 +50,7 @@ export function Hero({ onOpenResume, onScrollToNext }: HeroProps) {
           {/* Subtle Technical Label */}
           <div className="inline-flex items-center gap-2 text-xs font-mono-tech text-white/50 tracking-widest uppercase">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            <span className="truncate">PORTFOLIO // PYTHON &amp; TELEGRAM</span>
+            <span className="truncate">PORTFOLIO // FULLSTACK</span>
           </div>
 
           {/* Massive Display Heading */}
@@ -138,8 +138,8 @@ export function Hero({ onOpenResume, onScrollToNext }: HeroProps) {
               <span className="block leading-tight">ВНЕДРЁН В ИТ</span>
             </div>
             <div className="min-w-0">
-              <span className="text-white font-bold block text-xs sm:text-sm truncate">Python / React</span>
-              <span className="block leading-tight">ОСНОВНОЙ СТЕК</span>
+              <span className="text-white font-bold block text-xs sm:text-sm truncate">Fullstack</span>
+              <span className="block leading-tight">BACKEND + UI</span>
             </div>
             <div className="min-w-0">
               <span className="text-white font-bold block text-xs sm:text-sm truncate">Open</span>

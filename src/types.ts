@@ -77,33 +77,45 @@ export interface SocialLink {
   handle: string;
 }
 
-export interface ResumeStackLine {
+export interface ResumeKvRow {
   label: string;
-  value: string;
+  value: string | string[];
 }
 
-export interface ResumeProjectBlock {
+export interface ResumeCaseRow {
+  label: string;
+  lines: string[];
+}
+
+export interface ResumeCase {
   title: string;
-  bullets: string[];
+  subtitle?: string;
+  rows: ResumeCaseRow[];
 }
 
 export interface ResumeJob {
   title: string;
+  role?: string;
   period: string;
-  projects: ResumeProjectBlock[];
+  intro?: string;
+  bullets?: string[];
+  projects: ResumeCase[];
 }
 
 export interface ResumeData {
   fullName: string;
   title: string;
-  contactsLine: string;
-  locationLine: string;
-  salary: string;
-  about: string;
-  stack: ResumeStackLine[];
+  email: string;
+  phone: string;
+  telegram: string;
+  github: string;
+  location: string;
+  profile: string[];
+  technologies: ResumeKvRow[];
+  ai: ResumeKvRow[];
   jobs: ResumeJob[];
-  pets: ResumeProjectBlock[];
-  education: string[];
+  pets: ResumeCase[];
+  education: ResumeKvRow[];
 }
 
 export interface PersonalInfo {
@@ -123,8 +135,6 @@ export interface PersonalInfo {
   telegramLink: string;
   githubUrl: string;
   linkedinUrl?: string;
-  twitterUrl?: string;
-  twitterLink?: string;
   contactWorkerUrl?: string;
   resumePdf: string;
   resumeDownloadName: string;
